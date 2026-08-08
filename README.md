@@ -1184,6 +1184,82 @@ This project demonstrates practical experience with:
 
 ---
 
+# Deployment Evidence
+
+The screenshots below demonstrate successful deployment, validation and verification of the Azure landing zone.
+
+## GitHub Actions CI
+
+Successful Terraform validation pipeline using GitHub Actions and Azure OIDC authentication.
+
+![GitHub Actions](docs/screenshots/01-github-actions-success.png)
+
+---
+
+## Terraform Validation
+
+Terraform confirms the deployed infrastructure matches the configuration with no drift.
+
+![Terraform Plan](docs/screenshots/02-terraform-no-drift.png)
+
+---
+
+## Azure Resource Group
+
+Resource group containing all platform resources.
+
+![Resource Group](docs/screenshots/03-resource-group.png)
+
+---
+
+## Virtual Network
+
+Three-tier virtual network with Web, Application and Data subnets.
+
+![Virtual Network](docs/screenshots/04-vnet-subnets.png)
+
+---
+
+## Azure Key Vault
+
+Azure Key Vault configured with Azure RBAC.
+
+![Key Vault](docs/screenshots/05-key-vault.png)
+
+---
+
+## Managed Identity
+
+User Assigned Managed Identity used for secure authentication.
+
+![Managed Identity](docs/screenshots/06-managed-identity.png)
+
+---
+
+## Log Analytics Workspace
+
+Centralised monitoring workspace used by Azure Monitor.
+
+![Log Analytics](docs/screenshots/07-log-analytics.png)
+
+---
+
+## Azure Monitoring
+
+Azure Service Health Activity Log Alert connected to an Action Group.
+
+![Monitoring](docs/screenshots/08-monitoring.png)
+
+---
+
+## Terraform Remote State
+
+Terraform backend stored securely in Azure Blob Storage.
+
+![Remote State](docs/screenshots/09-remote-state.png)
+
+---
+
 ## Author
 
 **Adeel**
