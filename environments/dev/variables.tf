@@ -31,3 +31,9 @@ variable "tenant_id" {
   description = "Azure tenant ID."
   type        = string
 }
+
+variable "alert_email" {
+  description = "Email address used for Azure Monitor notifications."
+  type        = string
+  sensitive   = true
+}

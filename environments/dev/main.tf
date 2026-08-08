@@ -48,12 +48,12 @@ resource "azurerm_subscription_policy_assignment" "require_tag_environment" {
 module "monitoring" {
   source = "../../modules/monitoring"
 
-  resource_group_name           = module.resource_group.name
-  location                      = module.resource_group.location
-  log_analytics_workspace_name  = "law-portfolio-dev-uks"
-  action_group_name             = "ag-portfolio-dev-uks"
-  action_group_short_name       = "agdev"
-  subscription_id               = var.subscription_id
-  alert_email                   = "adeelhussain93@gmail.com"
-  tags                          = local.common_tags
+  resource_group_name          = module.resource_group.name
+  location                     = module.resource_group.location
+  log_analytics_workspace_name = "law-portfolio-dev-uks"
+  action_group_name            = "ag-portfolio-dev-uks"
+  action_group_short_name      = "agdev"
+  subscription_id              = var.subscription_id
+  alert_email                  = var.alert_email
+  tags                         = local.common_tags
 }
