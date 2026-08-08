@@ -26,3 +26,8 @@ variable "project_name" {
   type        = string
   default     = "portfolio"
 }
+
+variable "tenant_id" {
+  description = "Azure tenant ID."
+  type        = string
+}
