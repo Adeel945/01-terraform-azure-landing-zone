@@ -116,11 +116,11 @@ dev.terraform.tfstate                   |
                                                    Email Alert
 ```
 
-A graphical Azure architecture diagram will be stored in:
+## Architecture Diagram
 
-```text
-docs/architecture.png
-```
+The following diagram illustrates the deployed Azure landing zone architecture.
+
+![Azure Landing Zone Architecture](docs/architecture.png)
 
 ---
 
