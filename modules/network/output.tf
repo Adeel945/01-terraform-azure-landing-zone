@@ -23,3 +23,11 @@ output "network_security_group_ids" {
     name => nsg.id
   }
 }
+
+output "route_table_ids" {
+  description = "A map of route table names and their resource IDs."
+  value = {
+    for name, rt in azurerm_route_table.this :
+    name => rt.id
+  }
+}
